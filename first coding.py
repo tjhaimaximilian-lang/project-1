@@ -1,0 +1,6 @@
+print("i wake up at 7am")
+print("i go to school at 8am")
+print("hours i stay at school for:",3+3)
+print("i go to after school for 3 hours")
+print("i shower at 7am")
+print("i go to sleep at 8 or 9am")
